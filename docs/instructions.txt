@@ -4,6 +4,14 @@ FLIRTFIX MARKET - COMMANDS
 Run these from the project folder:
 C:\Users\attre\OneDrive\Desktop\Work\flirtfix_market
 
+Project layout (current):
+- CLI launcher: reel_automation.py
+- Source package: src\flirtfix_market\
+- HTML template: templates\slide.html
+- Brand config: config\brand_config.json
+- Prompt templates: prompts\
+- Utility scripts: scripts\
+
 
 1) Python virtual environment
 -----------------------------
@@ -28,7 +36,7 @@ Install Chromium for Playwright:
 python -m playwright install chromium
 
 
-3) NPM setup (font packages used by html_to_reels_png.py)
+3) NPM setup (font packages used by scripts/html_to_reels_png.py)
 ---------------------------------------------------------
 
 Initialize npm (only once, if package.json does not exist):
@@ -63,40 +71,40 @@ ffmpeg -version
 5) HTML -> PNG (Reels image)
 ----------------------------
 
-Render slide.html to PNG:
-python html_to_reels_png.py slide.html output.png
+Render templates/slide.html to PNG:
+python scripts/html_to_reels_png.py templates/slide.html output.png
 
 
 6) Caption reveal video (3s no caption + 3s with caption)
 ----------------------------------------------------------
 
 Default export:
-python make_caption_reveal_video.py --output caption_reveal.mp4
+python scripts/make_caption_reveal_video.py --output caption_reveal.mp4
 
 Higher quality export:
-python make_caption_reveal_video.py --output caption_reveal_hq.mp4 --crf 12
+python scripts/make_caption_reveal_video.py --output caption_reveal_hq.mp4 --crf 12
 
 Instagram preset (recommended upload export):
-python make_caption_reveal_video.py --output caption_reveal_instagram.mp4 --instagram
+python scripts/make_caption_reveal_video.py --output caption_reveal_instagram.mp4 --instagram
 
 Lossless master export (very large file):
-python make_caption_reveal_video.py --output caption_reveal_master.mp4 --lossless
+python scripts/make_caption_reveal_video.py --output caption_reveal_master.mp4 --lossless
 
 Explicit durations (same as default timeline):
-python make_caption_reveal_video.py --output caption_reveal.mp4 --first-seconds 3 --second-seconds 3
+python scripts/make_caption_reveal_video.py --output caption_reveal.mp4 --first-seconds 3 --second-seconds 3
 
 60 FPS export:
-python make_caption_reveal_video.py --input slide.html --output caption_reveal_60fps.mp4 --fps 60
+python scripts/make_caption_reveal_video.py --input templates/slide.html --output caption_reveal_60fps.mp4 --fps 60
 
 
 7) CMD one-liners (using local venv Python)
 -------------------------------------------
 
 Default video export from CMD:
-cd /d C:\Users\attre\OneDrive\Desktop\Work\flirtfix_market && .venv\Scripts\python.exe make_caption_reveal_video.py --output caption_reveal.mp4
+cd /d C:\Users\attre\OneDrive\Desktop\Work\flirtfix_market && .venv\Scripts\python.exe scripts\make_caption_reveal_video.py --output caption_reveal.mp4
 
 Default video export from CMD (with FFmpeg temp PATH):
-cd /d C:\Users\attre\OneDrive\Desktop\Work\flirtfix_market && set PATH=%PATH%;C:\ffmpeg\bin && .venv\Scripts\python.exe make_caption_reveal_video.py --output caption_reveal.mp4
+cd /d C:\Users\attre\OneDrive\Desktop\Work\flirtfix_market && set PATH=%PATH%;C:\ffmpeg\bin && .venv\Scripts\python.exe scripts\make_caption_reveal_video.py --output caption_reveal.mp4
 
 
 8) Notes

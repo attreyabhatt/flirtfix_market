@@ -42,6 +42,7 @@ pnpm-debug.log*
 .env
 .env.*
 !.env.example
+.flirtfix/
 
 # OS/editor files
 .DS_Store
@@ -51,6 +52,4 @@ Thumbs.db
 
 # Project-generated outputs
 outputs/
-output.png
-preview.png
-caption_reveal_hq.mp4
+assets/previews/

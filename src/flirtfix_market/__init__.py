@@ -1,0 +1,1 @@
+"""FlirtFix market automation package."""

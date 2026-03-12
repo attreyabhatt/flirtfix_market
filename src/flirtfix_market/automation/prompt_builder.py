@@ -5,11 +5,30 @@ from pathlib import Path
 from typing import Any
 
 
-PROMPTS_DIR = Path(__file__).resolve().parent.parent / "prompts"
+def _resolve_prompts_dir() -> Path:
+    module_dir = Path(__file__).resolve().parent
+    candidates: list[Path] = [module_dir.parent / "prompts"]
+
+    if len(module_dir.parents) >= 4:
+        candidates.append(module_dir.parents[3] / "prompts")
+
+    candidates.append(Path.cwd() / "prompts")
+
+    for candidate in candidates:
+        if candidate.is_dir():
+            return candidate
+    return module_dir.parent / "prompts"
+
+
+PROMPTS_DIR = _resolve_prompts_dir()
 
 
 def load_template(name: str) -> str:
     path = PROMPTS_DIR / name
+    if not path.is_file():
+        raise FileNotFoundError(
+            f"Prompt template not found: {path}. Looked under prompts dir `{PROMPTS_DIR}`."
+        )
     return path.read_text(encoding="utf-8")
 
 

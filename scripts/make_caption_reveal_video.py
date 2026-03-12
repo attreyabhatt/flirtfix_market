@@ -1,11 +1,11 @@
 """
-Create a 6-second video from `slide.html` using the existing HTML->PNG pipeline.
+Create a 6-second video from `templates/slide.html` using the existing HTML->PNG pipeline.
 
 Timeline (default):
   - First 3 seconds: caption text hidden (`.rtc`)
   - Next 3 seconds: caption text visible (original slide)
 
-This script does not modify `slide.html`. It creates temporary HTML/PNG files,
+This script does not modify the source HTML. It creates temporary HTML/PNG files,
 uses `html_to_reels_png.py`'s `convert()` function to render images, then builds
 an MP4 via `ffmpeg`.
 """
@@ -20,7 +20,11 @@ import sys
 import tempfile
 from pathlib import Path
 
-from html_to_reels_png import REELS_HEIGHT, REELS_WIDTH, convert
+try:
+    from .html_to_reels_png import REELS_HEIGHT, REELS_WIDTH, convert
+except ImportError:
+    # Allows direct execution: `python scripts/make_caption_reveal_video.py`
+    from html_to_reels_png import REELS_HEIGHT, REELS_WIDTH, convert
 
 
 DEFAULT_FIRST_SECONDS = 3.0
@@ -202,7 +206,11 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Create a video where the caption appears after 3 seconds."
     )
-    parser.add_argument("--input", default="slide.html", help="Source HTML file (default: slide.html)")
+    parser.add_argument(
+        "--input",
+        default="templates/slide.html",
+        help="Source HTML file (default: templates/slide.html)",
+    )
     parser.add_argument(
         "--output", default="caption_reveal.mp4", help="Output video path (default: caption_reveal.mp4)"
     )
@@ -295,4 +303,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

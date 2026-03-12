@@ -16,10 +16,10 @@ Requirements:
     npm install @fontsource/cormorant-garamond @fontsource/montserrat @fontsource/bebas-neue
 
 Usage:
-    python html_to_reels_png.py input.html output.png
+    python scripts/html_to_reels_png.py input.html output.png
 
     # Or import and call directly:
-    from html_to_reels_png import convert
+    from scripts.html_to_reels_png import convert
     convert("input.html", "output.png")
 """
 
