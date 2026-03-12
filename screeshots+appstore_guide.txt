@@ -1,0 +1,99 @@
+This is the **"Click-by-Click" Master Guide** for using **AppMockup.com (Studio)** to build your "Rolex-tier" screenshots.
+
+Since AppMockup Studio is a powerful tool with many buttons, follow these exact steps to avoid getting lost in the "generic template" trap.
+
+### **Phase 1: The Setup (The Canvas)**
+
+1.  Go to **studio.app-mockup.com**.
+2.  **Close the "Templates" popup.** Do *not* choose a pre-made template. They are too busy and colorful. You want a blank slate.
+3.  **Set the Canvas Size:**
+    *   On the left sidebar, click the **Settings** (Gear icon) or look for the resolution dropdown.
+    *   Select **iOS 6.5"** (1242 x 2688) or **6.7"** (1290 x 2796). This works for both Apple and Google Play (Google accepts these sizes perfectly).
+
+### **Phase 2: The "Luxury" Background**
+
+1.  Click on the **Background** layer in the left sidebar (or click the empty white space on the canvas).
+2.  In the **Right Panel** (Properties), look for the **Fill** section.
+3.  Click the Color Swatch.
+4.  **Paste your Hex Code:** `#0A0B0E`.
+    *   *Result:* Your screen should now be that deep, expensive Charcoal Black.
+5.  **Turn ON "Panoramic Background"** (Toggle switch in the Right Panel).
+    *   *Why:* This ensures the black background connects seamlessly across all your screenshots if users scroll through them.
+
+### **Phase 3: The Device Frames (The Hardware)**
+
+1.  Click the **"Device"** button (Phone icon) in the top toolbar.
+2.  **Select Model:** Choose **iPhone 15 Pro** (It looks more premium than the Android frames usually, and Play Store allows it).
+3.  **Frame Color:** In the Right Panel, find the "Device Color" or "Frame" dropdown.
+    *   Select **Titanium Black**, **Graphite**, or **Deep Purple**.
+    *   *Avoid:* Silver or Blue. They look too playful.
+4.  **Shadows:**
+    *   Find the **Shadow** slider in the Right Panel.
+    *   Increase **Opacity** to **40%**.
+    *   Increase **Blur** to **50px**.
+    *   *Goal:* You want a soft, diffuse shadow, not a harsh black outline.
+
+### **Phase 4: Building the 5 Slides (The Assembly)**
+
+Now you will build your 5 distinct slides using the specific layouts we discussed.
+
+#### **Slide 1: The Splash (Floating Hero)**
+*   **Action:** Click "Add Screenshot" to create your first slide.
+*   **Upload:** Drag your **Splash Screen** screenshot into the phone frame area.
+*   **Position:** Click the phone frame. Use the handles to make it **Small** and **Centered**.
+*   **Text:**
+    *   Click the **"Text"** (T) icon.
+    *   Type: **THE UNFAIR ADVANTAGE**
+    *   **Font:** Search for **"Playfair Display"** or **"Merriweather"**.
+    *   **Color:** `#FFFFFF` (White) or `#FFD4AF37` (Gold).
+    *   **Position:** Move the text to the very top. Center it.
+
+#### **Slide 2: The Analysis (Standard View)**
+*   **Action:** Click the `+` button to add Slide 2.
+*   **Upload:** Drag your **Profile Analysis** screenshot in.
+*   **Position:** Resize the phone so the **Bottom** of the phone touches the bottom of the canvas. The top of the phone should be cut off slightly or just visible.
+*   **Text:**
+    *   Header: **DEEP PROFILE ANALYSIS**
+    *   Subtext: *Sherlock-level insights.* (Use a Sans-Serif font like **Roboto** or **Inter** for this line, make it Grey `#B0B0B0`).
+
+#### **Slide 3: The Reply (The Zoom)**
+*   **Action:** Add Slide 3.
+*   **Upload:** Drag your **Chat Reply** screenshot in.
+*   **Position:** This is critical. **Scale the phone WAY up.**
+    *   Make it so huge that the phone's edges go *off the canvas*.
+    *   Center the **Yellow Reply Cards** in the middle of the image.
+*   **Why:** Users scrolling fast can't read tiny text. This forces them to read your witty replies.
+*   **Text:**
+    *   Header: **MASTER THE SUBTEXT**
+
+#### **Slide 4: The Speed (Toast)**
+*   **Action:** Add Slide 4.
+*   **Upload:** Drag your **Toast Notification** screenshot in.
+*   **Position:** Standard size (Phone fully visible in the center).
+*   **Text:**
+    *   Header: **ZERO FRICTION**
+
+#### **Slide 5: The Upsell (Pricing)**
+*   **Action:** Add Slide 5.
+*   **Upload:** Drag your **New Pricing** screenshot in.
+*   **Position:** Phone fully visible.
+*   **Text:**
+    *   Header: **ELITE INTELLIGENCE**
+    *   Subtext: *Join the top 1% of daters.*
+
+### **Phase 5: Exporting**
+
+1.  Click the **Export** button (Top Right).
+2.  **Format:** Select **PNG** (Higher quality than JPG).
+3.  **Resolution:** Keep it at the default **High** or **1242px width**.
+4.  **Download.**
+
+### **One Final "Rolex" Trick for AppMockup**
+If you want that **"Gold Glow"** behind the phone (which AppMockup doesn't do natively as well as Canva):
+
+1.  Export your slides *without* the text (just the phone on black).
+2.  Open them in a photo editor.
+3.  Paint a large, soft **Gold** or **Pink** dot behind the phone.
+4.  Then re-upload/add the text.
+
+*(But honestly, if you follow the Dark Background + Titanium Frame instructions above, it will look 95% perfect without this extra step.)*

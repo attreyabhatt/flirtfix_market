@@ -1,0 +1,176 @@
+Now the focus is on ideating for ig reel content like thie one in html file. Foe example - this one focuses on getting the number
+
+So far
+I have an html file that I cam edit to add these ideas. Currently I have written poython code thay converts html to png then creates a 6 second video.  
+
+To automate this fully I would need 
+
+- AI to generate ideas like this. 
+(Idea 1:
+🎬 Hook: Stop Opening With "Hey" On Dating Apps
+❌ Wrong: "Hey" / "Hey how are you?" / "What's up?"
+✅ Steal These Instead... (Read The Caption)
+10 killer opening lines for dating apps)
+- Add this to my html file. 
+- Create the video  
+
+
+
+- Then create the captions for instagram 
+
+- And title + decription for yt
+
+For example for the current html file - 
+Hook: Stop Begging For Her Number Saying
+Wrong: "Please Can I Have Your Number?"
+Steal These Instead...
+(Read The Caption) - This will remain the same
+
+Youtube Title - 10 Lines To Get Her Number (Stop Begging)
+Youtube description - Stop asking 'please can I have your number?' Use these 10 confident lines instead.
+
+SAVE THIS POST FOR LATER
+
+1.
+
+"I have really enjoyed talking to you. Let's keep this going. What is the best way to reach you?"
+(Simple, polite, and shows clear interest without applying too much pressure.)
+
+2.
+
+"Our banter is too good to leave here. Are you more of an Instagram person or a texter?"
+(Low pressure, gives them a choice, and keeps the overall vibe fun.)
+
+3.
+
+"You stand out from the crowd in the best way. How do we stay connected?"
+(Complimentary without being overly eager. Shows genuine intrigue.)
+
+4.
+
+"I have a feeling we would have a lot of fun together. Drop your number and let's find out."
+(Bold, action-oriented, and highly confident.)
+
+5.
+
+"Let's skip the small talk. Drinks are on me this weekend. What is your number?"
+(Takes charge, proposes a clear plan, and removes hesitation.)
+
+6.
+
+"Meeting you was the highlight of my day. I am not going to miss the chance to see you again. What is your number?"
+(Makes them feel special while maintaining a strong, intentional frame.)
+
+7.
+
+"I prefer getting to know someone in person. When are you free to grab a coffee?"
+(Directs the interaction to real life. Sets a boundary against endless texting.)
+
+8.
+
+"You seem like someone who appreciates a good time. Give me your number and I will plan something fun for us."
+(Playful challenge, takes the lead on planning the date.)
+
+9.
+
+"I am going to be upfront because I know what I want. I want to take you out. Are you free this week?"
+(Unapologetically direct. Shows self-assurance and complete clarity.)
+
+10.
+
+"Walking away without your number would be a mistake. Let's make sure that does not happen."
+(Smooth, slightly dramatic but highly flattering and confident.)
+
+Want more lines like these? Check the link below and try FlirtFix - the AI that writes your texts for you.
+
+Follow @flirtfix_app on Instagram for daily tips
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+#dating #datingadvice #howtotalktogirls #datingtips #confidence
+
+
+IG caption:
+SAVE THIS POST FOR LATER
+
+1.
+
+"I have really enjoyed talking to you. Let's keep this going. What is the best way to reach you?"
+(Simple, polite, and shows clear interest without applying too much pressure.)
+
+2.
+
+"Our banter is too good to leave here. Are you more of an Instagram person or a texter?"
+(Low pressure, gives them a choice, and keeps the overall vibe fun.)
+
+3.
+
+"You stand out from the crowd in the best way. How do we stay connected?"
+(Complimentary without being overly eager. Shows genuine intrigue.)
+
+4.
+
+"I have a feeling we would have a lot of fun together. Drop your number and let's find out."
+(Bold, action-oriented, and highly confident.)
+
+5.
+
+"Let's skip the small talk. Drinks are on me this weekend. What is your number?"
+(Takes charge, proposes a clear plan, and removes hesitation.)
+
+6.
+
+"Meeting you was the highlight of my day. I am not going to miss the chance to see you again. What is your number?"
+(Makes them feel special while maintaining a strong, intentional frame.)
+
+7.
+
+"I prefer getting to know someone in person. When are you free to grab a coffee?"
+(Directs the interaction to real life. Sets a boundary against endless texting.)
+
+8.
+
+"You seem like someone who appreciates a good time. Give me your number and I will plan something fun for us."
+(Playful challenge, takes the lead on planning the date.)
+
+9.
+
+"I am going to be upfront because I know what I want. I want to take you out. Are you free this week?"
+(Unapologetically direct. Shows self-assurance and complete clarity.)
+
+10.
+
+"Walking away without your number would be a mistake. Let's make sure that does not happen."
+(Smooth, slightly dramatic but highly flattering and confident.)
+
+For more examples like this click the link in the bio and learn how to send irresistible texts
+
+Follow @flirtfix_app
+
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+#alpha #men #wisdom #quotes #growth 
+
+
+Extra instructions:
+The hastags and content need to optimized for that speific platform. For content I am trying to market my AI Dating Assistant by creating reels for that platform. Its known as flirtfix.
+
+Notes:
+You will need to use some kind of AI to generate these.
+Use gemini-3.1-pro-preview api
+Also create you will need to creates prompts for these too I guess

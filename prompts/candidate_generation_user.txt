@@ -1,0 +1,78 @@
+Generate {{candidate_count}} DISTINCT reel content candidates for this topic:
+TOPIC: {{topic}}
+{{category_context}}
+
+Template type for all candidates: "number_close"
+
+This reel uses a static image/video slide with these text slots:
+- hook (h1)
+- wrong_line (quote line)
+- steal_line (sub line)
+- read_caption_text (should usually remain exactly "{{read_caption_text}}")
+
+Field semantics (critical):
+- hook = the main anti-pattern headline shown in the slide h1. MUST attack the viewer's ego (e.g., "Stop Begging", "Stop Being Boring", "Stop Ruining The Vibe").
+- hook must read like a mistake call-out, not a list title
+- hook should usually start with "Stop ..."
+- good hook examples:
+  - Stop Begging For Her Number Saying
+  - Stop Opening With "Hey" On Dating Apps
+  - Stop Sending This Text When She Pulls Away
+- bad hook examples (DO NOT DO THIS):
+  - 10 Ways To Get Her Number
+  - 10 Texts To Revive A Dead Chat
+  - How To Get More Replies
+- wrong_line = must be an embarrassingly accurate, "too nice", needy, or overly logical quote that average guys actually send. It should make the viewer wince and think, "I've said that."
+- wrong_line must be a literal example text/message a man would actually send (not a topic/title)
+- wrong_line should look like something sendable in a chat, e.g. "Can I get your number?" or "Hey"
+- steal_line = concise CTA line, ideal <= 48 chars (e.g., "STEAL THESE INSTEAD...")
+
+Slide text constraints (important for layout fit):
+- hook: concise, strong, ideal <= 70 chars
+- wrong_line: short example phrase, ideal <= 95 chars
+- steal_line: concise CTA line, ideal <= 48 chars
+- steal_line must NOT include "Read The Caption" (that is rendered separately in the template)
+- read_caption_text: short, ideal <= 32 chars
+- read_caption_text should stay exactly "{{read_caption_text}}"
+
+Long-form content format rules:
+- exactly {{item_count}} items
+- The replacement `line` text MUST be confident, witty, direct, and slightly cocky. Do not generate boring, overly polite, or paragraph-long texts. Keep them punchy.
+- each item must have:
+  - line
+  - explanation (1 sentence, clear and practical on WHY this psychology works)
+
+Platform output requirements:
+1) Instagram
+- write ONLY:
+  - instagram_intro (2-5 short lines max, optimized for saves/shares/follows)
+  - instagram_outro (CTA/follow/link line(s))
+- do NOT write the full 10-item caption body inside intro/outro (the app will assemble it from `items`)
+- tailor hashtags for Instagram (not generic spam only)
+- include platform-specific hashtags array separate from caption text
+- use this CTA style when appropriate: {{instagram_cta}}
+- include brand mention/handle naturally when relevant: {{instagram_handle}}
+
+2) YouTube Shorts
+- write an SEO-friendly title (benefit + hook)
+- write ONLY:
+  - youtube_intro (short platform-appropriate intro, not a copy-paste of IG intro)
+  - youtube_outro (CTA line(s))
+- do NOT write the full 10-item description body inside intro/outro (the app will assemble it from `items`)
+- include separate youtube_hashtags array
+- use this CTA style when appropriate: {{youtube_cta}}
+
+Constraints:
+- For Platform output don't use emdashes.
+- Use single quotes around words only if necessary
+
+Retry feedback from previous attempt (if any):
+{{retry_feedback}}
+
+OUTPUT FORMAT:
+- Return ONLY valid JSON
+- No markdown
+- No code fences
+
+Required JSON shape example (keys and nesting must match):
+{{json_schema_example}}

@@ -1,0 +1,144 @@
+FLIRTFIX MARKET - COMMANDS
+==========================
+
+Run these from the project folder:
+C:\Users\attre\OneDrive\Desktop\Work\flirtfix_market
+
+
+1) Python virtual environment
+-----------------------------
+
+Create venv:
+python -m venv .venv
+
+Activate venv (PowerShell):
+.\.venv\Scripts\Activate.ps1
+
+If PowerShell blocks scripts (current session only):
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+
+2) Python dependencies (for HTML -> PNG rendering)
+--------------------------------------------------
+
+Install Python packages:
+pip install playwright pillow
+
+Install Chromium for Playwright:
+python -m playwright install chromium
+
+
+3) NPM setup (font packages used by html_to_reels_png.py)
+---------------------------------------------------------
+
+Initialize npm (only once, if package.json does not exist):
+npm init -y
+
+Install font packages:
+npm install @fontsource/cormorant-garamond @fontsource/montserrat @fontsource/bebas-neue
+
+Check versions:
+node -v
+npm -v
+
+
+4) FFmpeg setup
+---------------
+
+FFmpeg is required for video export.
+
+Temporary PATH for current PowerShell session:
+$env:Path += ";C:\ffmpeg\bin"
+
+Verify FFmpeg:
+ffmpeg -version
+
+Temporary PATH for current CMD session:
+set PATH=%PATH%;C:\ffmpeg\bin
+
+Verify FFmpeg (CMD):
+ffmpeg -version
+
+
+5) HTML -> PNG (Reels image)
+----------------------------
+
+Render slide.html to PNG:
+python html_to_reels_png.py slide.html output.png
+
+
+6) Caption reveal video (3s no caption + 3s with caption)
+----------------------------------------------------------
+
+Default export:
+python make_caption_reveal_video.py --output caption_reveal.mp4
+
+Higher quality export:
+python make_caption_reveal_video.py --output caption_reveal_hq.mp4 --crf 12
+
+Instagram preset (recommended upload export):
+python make_caption_reveal_video.py --output caption_reveal_instagram.mp4 --instagram
+
+Lossless master export (very large file):
+python make_caption_reveal_video.py --output caption_reveal_master.mp4 --lossless
+
+Explicit durations (same as default timeline):
+python make_caption_reveal_video.py --output caption_reveal.mp4 --first-seconds 3 --second-seconds 3
+
+60 FPS export:
+python make_caption_reveal_video.py --input slide.html --output caption_reveal_60fps.mp4 --fps 60
+
+
+7) CMD one-liners (using local venv Python)
+-------------------------------------------
+
+Default video export from CMD:
+cd /d C:\Users\attre\OneDrive\Desktop\Work\flirtfix_market && .venv\Scripts\python.exe make_caption_reveal_video.py --output caption_reveal.mp4
+
+Default video export from CMD (with FFmpeg temp PATH):
+cd /d C:\Users\attre\OneDrive\Desktop\Work\flirtfix_market && set PATH=%PATH%;C:\ffmpeg\bin && .venv\Scripts\python.exe make_caption_reveal_video.py --output caption_reveal.mp4
+
+
+8) Notes
+--------
+
+- Use --lossless for a local master file only (large file, lower compatibility).
+- Use --instagram for the best upload-ready default settings.
+- VS Code video preview can look softer than the actual file; check in VLC or another player.
+
+
+9) AI Reel Automation (Gemini + render pipeline)
+------------------------------------------------
+
+Set Gemini API key (PowerShell, current session):
+$env:GEMINI_API_KEY = "your_api_key_here"
+
+Set Gemini API key (CMD, current session):
+set GEMINI_API_KEY=your_api_key_here
+
+Generate a full reel package (3 AI candidates -> choose one -> render media + copy):
+python reel_automation.py --topic "dating app opener"
+
+Fully automated ideation flow (AI generates categories -> topics -> reel candidates):
+python reel_automation.py
+
+Skip category ideation and only ideate topics inside a category:
+python reel_automation.py --category "Dating App Openers"
+
+Non-interactive run (preselect candidate 2):
+python reel_automation.py --topic "getting her number" --select 2
+
+Non-interactive ideation selections:
+python reel_automation.py --select-category 2 --select-topic 4 --select 1
+
+Dry run (generate + choose + fill HTML + export copy, no PNG/video render):
+python reel_automation.py --dry-run
+
+Verbose logs:
+python reel_automation.py --topic "dating app opener" --verbose
+
+Change model (if needed):
+python reel_automation.py --topic "dating app opener" --model gemini-3.1-pro-preview
+
+Outputs are written to:
+outputs\<timestamp>_<topic-slug>\

@@ -1,0 +1,30 @@
+Generate {{category_count}} BROAD online-dating content categories for FlirtFix.
+
+Goal:
+- categories should be useful buckets for future reels (not final reel topics yet)
+- keep them broad enough to contain many topic ideas
+- examples of desired breadth: openers, asking her out, left on read, follow-ups, moving off the app
+
+Constraints:
+- must be about online dating, texting, dating app conversations, follow-ups, or asking someone out
+- must fit FlirtFix (AI dating/texting assistant)
+- avoid categories that are explicit, abusive, coercive, or platform-unsafe
+- avoid repeating recent categories/topics if possible
+- MUST focus on high-stakes "wins" and forward escalation (e.g., securing the number, asking her out, flirting, teasing).
+- ABSOLUTELY NO "failure recovery" categories (DO NOT generate categories about fixing dead chats, double texting, being ghosted, apologizing, or escaping the friendzone). The content must come from a position of power, not defeat.
+
+Recent history to avoid repeating:
+{{recent_history_json}}
+
+Retry feedback from previous attempt (if any):
+{{retry_feedback}}
+
+Return ONLY valid JSON (no markdown/code fences) in this shape:
+{
+  "categories": [
+    {
+      "category": "Dating App Openers",
+      "description": "Broad bucket focused on first messages and starting conversations."
+    }
+  ]
+}

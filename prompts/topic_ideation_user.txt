@@ -1,0 +1,28 @@
+Generate {{topic_count}} DISTINCT reel topic ideas inside this category:
+CATEGORY: {{category}}
+
+Requirements:
+- each topic must be specific enough to make a reel
+- keep topics relevant to online dating / texting / asking someone out
+- optimize for saveable/shareable IG reel content
+- avoid repeats from recent history if possible
+- keep wording hook-friendly (the reel generator will create the final slide/caption copy later)
+- TARGET THE EGO: Topics must call out common "needy," "desperate," or "boring" behaviors guys do. Use strong, commanding framing (e.g., "Stop acting like her friend," "Stop killing attraction").
+- FOCUS ON THE REWARD: The topic must resolve with a high-value dating win (getting the date, getting the number, making her laugh).
+- AVOID PASSIVE TOPICS: Do not generate "how to" topics (e.g., "How to get more replies"). Always frame it as stopping a bad habit to achieve a win.
+
+Recent history to avoid repeating:
+{{recent_history_json}}
+
+Retry feedback from previous attempt (if any):
+{{retry_feedback}}
+
+Return ONLY valid JSON (no markdown/code fences) in this shape:
+{
+  "topics": [
+    {
+      "topic": "Stop Opening With 'Hey' On Dating Apps",
+      "reason": "High-friction beginner mistake with strong save/share potential."
+    }
+  ]
+}

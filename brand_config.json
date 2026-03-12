@@ -1,0 +1,23 @@
+{
+  "brand_name": "FlirtFix",
+  "product_name": "FlirtFix",
+  "instagram_handle": "@flirtfix_app",
+  "instagram_cta": "For more examples like this click the link in the bio and learn how to send irresistible texts",
+  "youtube_cta": "Want more lines like these? Try FlirtFix here: https://tryagaintext.com/flirtfix",
+  "default_read_caption_text": "(Read The Caption)",
+  "audience_default": "men-focused dating tips",
+  "tone_default": "moderate edgy confidence, respectful and platform-safe",
+  "platform_defaults": {
+    "instagram": {
+      "hashtags_min": 5,
+      "hashtags_max": 5
+    },
+    "youtube": {
+      "title_max_chars": 90,
+      "description_target_range": [
+        300,
+        1200
+      ]
+    }
+  }
+}
